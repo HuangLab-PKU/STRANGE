@@ -1,0 +1,52 @@
+THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
+===============================================================================
+Original STRANGE code and scripts are licensed under the PolyForm Noncommercial
+License 1.0.0 (see LICENSE). STRANGE also incorporates or may be distributed
+alongside the following third-party software components and unmodified runtime
+libraries, which remain governed exclusively by their respective owners'
+license agreements. Full license texts and version manifests are provided in
+the "licenses/" directory.
+
+-------------------------------------------------------------------------------
+1. miniz v3.1.1 (Lossless Data Compression Library)
+-------------------------------------------------------------------------------
+Used in: src/ and statically compiled into bin/read_mzml_mex.mexw64 for
+zlib-compressed mzML binary stream decompression.
+License: MIT License (see licenses/miniz-3.1.1.txt)
+
+Copyright 2013-2014 RAD Game Tools and Valve Software
+Copyright 2010-2014 Rich Geldreich and Tenacious Software LLC
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the conditions in licenses/miniz-3.1.1.txt.
+
+-------------------------------------------------------------------------------
+2. NVIDIA CUDA Runtime Libraries (CUDA Toolkit v12.4.0)
+-------------------------------------------------------------------------------
+Used by: bin/Deconv_iso.exe (CUDA Runtime cudart is statically linked; dynamic
+math/JIT libraries cublas64_12.dll, cublasLt64_12.dll, cufft64_11.dll,
+cusolver64_11.dll, cusparse64_12.dll, and nvJitLink_120_0.dll are bundled in
+bin/ in the full release archive, or resolved from a local CUDA 12.4
+installation in the lightweight archive).
+Copyright (c) NVIDIA Corporation. All rights reserved.
+
+Redistributed in unmodified binary form pursuant to the NVIDIA CUDA Toolkit End
+User License Agreement (EULA), Section 2.6, Attachment A (Redistributable
+Software). Use of these runtime libraries is subject to the NVIDIA CUDA Toolkit
+EULA located in licenses/NVIDIA-CUDA-12.4-EULA.txt (exact SDK component
+versions are recorded in licenses/CUDA-component-versions.json).
+
+-------------------------------------------------------------------------------
+3. Microsoft Visual C++ x64 Redistributable Runtime (v14.51.36247.0)
+-------------------------------------------------------------------------------
+Used by: bin/read_mzml_mex.mexw64 and bin/Deconv_iso.exe (application-local
+binaries in bin/: msvcp140.dll, vcruntime140.dll, and vcruntime140_1.dll).
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Included Microsoft Visual C++ Redistributable runtime DLLs are distributed
+unmodified in accordance with the Microsoft Visual Studio 2022 Distributable
+Code license terms (see licenses/Microsoft-runtime-notice.txt).

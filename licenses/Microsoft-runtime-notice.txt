@@ -1,0 +1,19 @@
+Microsoft Visual C++ x64 Runtime 14.51.36247.0
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Included unmodified application-local redistributable binaries:
+  msvcp140.dll
+  vcruntime140.dll
+  vcruntime140_1.dll
+
+Source: Microsoft Visual C++ Redistributable, vcRuntimeMinimum_amd64,
+version 14.51.36247, original Microsoft-signed CAB/MSI installation cache.
+No Windows system DLLs or NVIDIA driver DLLs are redistributed in this package.
+
+Microsoft Visual Studio 2022 redistribution permissions and terms:
+https://learn.microsoft.com/en-us/visualstudio/releases/2022/redistribution
+
+Runtime binary compatibility and minimum runtime version requirements:
+https://learn.microsoft.com/en-us/cpp/porting/binary-compat-2015-2017
+
+The notices here do not replace the applicable Microsoft license terms.

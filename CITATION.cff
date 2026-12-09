@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the accompanying article and this software archive."
+title: "STRANGE"
+version: 1.0.0
+date-released: 2026-12-9
+doi: 10.5281/zenodo.24991381
+url: "https://github.com/HuangLab-PKU/STRANGE"
+license: PolyForm-Noncommercial-1.0.0
+authors:
+  - family-names: "Lai"
+    given-names: "Tiancheng"
+    orcid: "https://orcid.org/0009-0005-8210-0180"
+  - family-names: "Huang"
+    given-names: "Yanyi"
+    orcid: "https://orcid.org/0000-0002-7297-1266"
+  - family-names: "Wang"
+    given-names: "Guanbo"
+    orcid: "https://orcid.org/0000-0002-5468-8993"
